@@ -1,1 +1,1 @@
-Welcome to the soundgram wiki!
+사운드그램 리팩터링 프로젝트를 위한 위키입니다.
